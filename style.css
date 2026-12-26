@@ -1,52 +1,47 @@
 body {
   margin: 0;
+  padding: 0;
 }
 
 .container {
   width: 100%;
   min-height: 100vh;
-  height: auto;
+
+  z-index: 100;
 }
 
-.menu {
-  position: fixed;
+.menu {}
 
-  max-height: 100vh;
-  overflow-y: auto;
+.LinkRow {}
+
+.LinkRow ul {
+  margin: 0;
+  padding: 0;
 
   display: flex;
   justify-content: center;
-  align-items: center;
-}
+  flex-wrap: wrap;
 
-.LinkColumn {
-  margin: 10px;
-  padding: 10px;
-}
-
-.LinkBlock {
-  margin-top: 10px;
-  margin-bottom: 10px;
-
-  padding: 5px;
-
-  display: flex;
-}
-
-ul {
   list-style: none;
+
+  background-color: grey;
 }
 
-.contents {
-  width: 100%;
-  min-height: 100vh;
 
-  display: flex;
-  justify-content: center;
-  align-items: center;
+.LinkBlock {}
 
-  margin-left: 20%;
+
+.LinkBlock a {
+  color: white;
 }
+
+.LinkBlock a:hover {
+  color: black;
+  background-color:#F5EB27;
+}
+
+
+.contents {}
 
 
 .imageGridRow{
