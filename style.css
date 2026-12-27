@@ -15,8 +15,15 @@ body {
   top: 0;
   left: 0;
   right: 0;
-  width: 100;
   z-index: 100;
+}
+
+.imageGridContainer {
+  display: flex;
+  justify-content: center;
+
+  margin: 25px;
+  padding: 20px;
 }
 
 .LinkRow {}
@@ -42,24 +49,27 @@ body {
   color: white;
   display: block;
   padding: 15px 20px;
+  text-decoration: none;
+
+  border: solid 2px white;
 }
 
 .LinkBlock a:hover {
   color: black;
+  border: solid 2px black;
   background-color:#F5EB27;
 }
 
 
 .contents {
-  padding-top: 20px;
+  padding-top: 64px;
 }
 
 
 .imageGridRow {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+  display: flex;
   gap: 1rem;
-  align-items: start;
+  align-items: flex-start;
 }
 
 .imageGridColumn {
@@ -74,6 +84,8 @@ body {
   max-width: 100%;
   height: auto;
   display: block;
+
+  border: solid 1px black;
 }
 
 @media screen and (max-width: 800px) {
