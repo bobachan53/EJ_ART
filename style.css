@@ -10,7 +10,14 @@ body {
   z-index: 100;
 }
 
-.menu {}
+.menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100;
+  z-index: 100;
+}
 
 .LinkRow {}
 
@@ -33,6 +40,8 @@ body {
 
 .LinkBlock a {
   color: white;
+  display: block;
+  padding: 15px 20px;
 }
 
 .LinkBlock a:hover {
@@ -41,28 +50,30 @@ body {
 }
 
 
-.contents {}
-
-
-.imageGridRow{
-  display: -ms-flexbox; /* IE10 */
-  display: flex;
-  -ms-flex-wrap: wrap; /* IE10 */
-  flex-wrap: wrap;
-  padding: 0 4px;
+.contents {
+  padding-top: 20px;
 }
 
-.imageGridColumn{
-  -ms-flex: 25%; /* IE10 */
-  flex: 25%;
-  max-width: 25%;
-  padding: 0 4px;
+
+.imageGridRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+  gap: 1rem;
+  align-items: start;
+}
+
+.imageGridColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  min-width: 0;
 }
 
 .imageGridColumn img {
-  margin-top: 8px;
-  vertical-align: middle;
   width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
 }
 
 @media screen and (max-width: 800px) {
